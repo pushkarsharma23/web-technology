@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GCET Jammu - Student Login</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <button id="themeToggle" class="theme-btn floating" type="button">🌙 Dark</button>
+
+    <main class="login-page">
+        <div class="login-box">
+            <a href="index.html"><img class="login-logo" src="https://gcetj.ac.in/logo.jpg" alt="GCET Jammu Logo"></a>
+            <h1>GCET Jammu</h1>
+            <p class="subtitle">Student Portal | Autonomous College</p>
+
+            <h2>Student Login</h2>
+
+            <!-- No <form> here: JavaScript (login.js) controls the login -->
+            <div class="input-group">
+                <span class="input-icon">👤</span>
+                <input type="text" id="username" placeholder="Roll Number or Email" autocomplete="username">
+            </div>
+            <div class="input-group">
+                <span class="input-icon">🔒</span>
+                <input type="password" id="password" placeholder="Enter Password" autocomplete="current-password">
+                <button type="button" class="toggle-pass" data-target="password">Show</button>
+            </div>
+
+            <div class="login-options">
+                <label class="remember"><input type="checkbox" id="rememberMe"> Remember Me</label>
+                <a href="forgot-password.html">Forgot Password?</a>
+            </div>
+
+            <!-- Error / success / info messages appear here -->
+            <div id="loginMessage" class="form-message"></div>
+
+            <button class="primary-btn" type="button" id="loginBtn">Login</button>
+
+            <p class="hint">"Remember Me" saves only your roll number / email in this browser. The password is never saved.</p>
+            <p class="auth-links">New student? <a href="register.html">Register here</a></p>
+
+            <div class="demo-box">
+                <strong>Demo logins (classroom use only)</strong><br>
+                2512051 / 12345 &nbsp;•&nbsp; 2512052 / 23456 &nbsp;•&nbsp; 2512053 / 34567<br>
+                You can also log in with the registered email address.
+            </div>
+            <p class="login-note">Demo portal for Web Technology project</p>
+        </div>
+    </main>
+    <p style="text-align:center;margin:20px;"><a href="index.html">🏠 College Website</a></p>
+
+    <script src="js/script.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

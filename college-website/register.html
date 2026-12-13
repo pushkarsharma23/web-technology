@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GCET Jammu - Student Registration</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <button id="themeToggle" class="theme-btn floating" type="button">🌙 Dark</button>
+
+    <main class="login-page">
+        <div class="login-box wide">
+            <a href="index.html"><img class="login-logo" src="https://gcetj.ac.in/logo.jpg" alt="GCET Jammu Logo"></a>
+            <h1>GCET Jammu</h1>
+            <p class="subtitle">Student Portal | Autonomous College</p>
+
+            <h2>Student Registration</h2>
+
+            <!-- novalidate: JavaScript (register.js) does the checking, not the browser -->
+            <form id="registerForm" novalidate>
+
+                <!-- Success / error message appears here -->
+                <div id="registerMessage" class="form-message"></div>
+
+                <div class="form-group">
+                    <label for="name">Full Name <span class="char-count" id="nameCount">0 / 40</span></label>
+                    <input type="text" id="name" maxlength="40" placeholder="Enter your full name">
+                    <span class="field-error" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="roll">Roll Number</label>
+                    <input type="text" id="roll" maxlength="10" placeholder="e.g. 2512054">
+                    <span class="field-error" id="rollError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="name@example.com">
+                    <span class="field-error" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number</label>
+                    <input type="tel" id="mobile" maxlength="10" placeholder="10-digit mobile number">
+                    <span class="field-error" id="mobileError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="branch">Branch</label>
+                    <select id="branch">
+                        <option value="">Select Branch</option>
+                        <option>Computer Science &amp; Engineering</option>
+                        <option>Information Technology</option>
+                        <option>Electronics &amp; Communication Engineering</option>
+                        <option>Mechanical Engineering</option>
+                        <option>Civil Engineering</option>
+                    </select>
+                    <span class="field-error" id="branchError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="semester">Semester</label>
+                    <select id="semester">
+                        <option value="">Select Semester</option>
+                        <option value="1st">1st Semester</option>
+                        <option value="2nd">2nd Semester</option>
+                        <option value="3rd">3rd Semester</option>
+                        <option value="4th">4th Semester</option>
+                        <option value="5th">5th Semester</option>
+                        <option value="6th">6th Semester</option>
+                        <option value="7th">7th Semester</option>
+                        <option value="8th">8th Semester</option>
+                    </select>
+                    <span class="field-error" id="semesterError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender</label>
+                    <div class="radio-row">
+                        <label><input type="radio" name="gender" value="Male"> Male</label>
+                        <label><input type="radio" name="gender" value="Female"> Female</label>
+                        <label><input type="radio" name="gender" value="Other"> Other</label>
+                    </div>
+                    <span class="field-error" id="genderError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="password-wrap">
+                        <input type="password" id="password" placeholder="At least 6 characters, letters + numbers">
+                        <button type="button" class="toggle-pass" data-target="password">Show</button>
+                    </div>
+                    <div class="strength"><div class="strength-bar" id="strengthBar"></div></div>
+                    <small class="strength-text" id="strengthText"></small>
+                    <span class="field-error" id="passwordError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <div class="password-wrap">
+                        <input type="password" id="confirmPassword" placeholder="Type the password again">
+                        <button type="button" class="toggle-pass" data-target="confirmPassword">Show</button>
+                    </div>
+                    <span class="field-error" id="confirmPasswordError"></span>
+                </div>
+
+                <button class="primary-btn" type="submit" id="registerBtn">Register</button>
+
+                <!-- Shown by register.js after a successful registration -->
+                <a id="loginLink" class="primary-btn link-btn hidden" href="login.html">Go to Login →</a>
+            </form>
+
+            <p class="auth-links">Already registered? <a href="login.html">Login here</a></p>
+            <p class="login-note">Classroom demo only - do NOT use a real password.</p>
+        </div>
+    </main>
+    <p style="text-align:center;margin:20px;"><a href="index.html">🏠 College Website</a></p>
+
+    <script src="js/script.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/register.js"></script>
+</body>
+</html>

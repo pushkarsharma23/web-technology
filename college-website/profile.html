@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - GCET Student Portal</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <header class="topbar">
+        <a href="index.html" class="brand">
+            <img src="https://gcetj.ac.in/logo.jpg" alt="GCET Logo">
+            <div>
+                <h1>GCET Jammu</h1>
+                <p>Student Portal</p>
+            </div>
+        </a>
+        <div class="top-right">
+            <button id="themeToggle" class="theme-btn" type="button">🌙 Dark</button>
+            <div class="student-mini">
+                <div class="avatar" data-student="initials">PS</div>
+                <div>
+                    <strong data-student="name">Student</strong>
+                    <small>Roll No. <span data-student="roll"></span></small>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar">
+            <span class="sidebar-title">Main Menu</span>
+            <a href="student-portal.html"> Dashboard</a>
+            <a class="active" href="profile.html"> My Profile</a>
+            <a href="courses.html"> My Courses</a>
+            <a href="results.html"> My Results</a>
+            <a href="notices.html"> Notice Board</a>
+            <a href="settings.html"> Settings</a>
+            <a href="change-password.html"> Change Password</a>
+            <a href="#" class="logout-link"> Logout</a>
+        </aside>
+
+        <main class="content">
+            <div class="page-title">
+                <h2>My Profile</h2>
+                <p>View and update your personal information.</p>
+            </div>
+
+            <div id="profileMessage" class="form-message"></div>
+
+            <div class="profile-grid">
+                <section class="panel profile-card">
+                    <div class="big-avatar" data-student="initials">PS</div>
+                    <h3 data-student="name"></h3>
+                    <p data-student="roll"></p>
+                    <p data-student="branch"></p>
+                    <br>
+                    <button class="small-btn" type="button" id="editProfileBtn">✏️ Edit Profile</button>
+                </section>
+
+                <section class="panel">
+                    <h3>Student Details</h3>
+                    <table class="detail-table">
+                        <tr><th>Full Name</th><td data-student="name"></td></tr>
+                        <tr><th>Roll Number</th><td data-student="roll"></td></tr>
+                        <tr><th>Email</th><td data-student="email"></td></tr>
+                        <tr><th>Mobile Number</th><td data-student="mobile"></td></tr>
+                        <tr><th>Branch</th><td data-student="branch"></td></tr>
+                        <tr><th>Semester</th><td data-student="semester"></td></tr>
+                        <tr><th>Gender</th><td data-student="gender"></td></tr>
+                    </table>
+                </section>
+            </div>
+
+            <!-- Hidden until "Edit Profile" is clicked -->
+            <section class="panel settings-form hidden" id="editPanel">
+                <h3>Edit Profile</h3>
+                <p class="help-text">Roll number, branch and semester cannot be changed here.</p>
+
+                <div class="form-group">
+                    <label for="editName">Full Name <span class="char-count" id="editNameCount">0 / 40</span></label>
+                    <input type="text" id="editName" maxlength="40">
+                    <span class="field-error" id="editNameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="editEmail">Email Address</label>
+                    <input type="email" id="editEmail">
+                    <span class="field-error" id="editEmailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="editMobile">Mobile Number</label>
+                    <input type="tel" id="editMobile" maxlength="10">
+                    <span class="field-error" id="editMobileError"></span>
+                </div>
+
+                <button class="small-btn" type="button" id="saveProfileBtn">Save Changes</button>
+                <button class="small-btn secondary" type="button" id="cancelEditBtn">Cancel</button>
+            </section>
+        </main>
+    </div>
+
+    <p style="text-align: center; margin: 20px;"><a href="index.html">🏠 College Website</a></p>
+
+    <button id="topBtn" type="button" title="Back to top">↑</button>
+    <script src="js/script.js"></script>
+    <script src="js/validation.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+</html>

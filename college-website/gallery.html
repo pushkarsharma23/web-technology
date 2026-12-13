@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery - GCET, Jammu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="imagebg">
+        <div class="heading">
+            <a href="index.html"> <img class="gcetlogo" src="gcetlogo.jpg" alt=""> </a>
+            <h1 class="college-name"> GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU (Autonomous College) </h1>
+        </div>
+        <header>
+            <div class="navbar">
+                <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu">☰</button>
+                <nav class="nav-links" id="navLinks">
+                    <a class="bar" href="home.html">Home</a>
+                    <a class="bar" href="faculty.html">Faculty</a>
+                    <a class="bar" href="student-portal.html">Students</a>
+                    <a class="bar" href="gallery.html">photo gallery</a>
+                    <a class="bar" href="admission.html">Student admission form</a>
+                </nav>
+                <button class="theme-btn" id="themeToggle" type="button">🌙 Dark</button>
+            </div>
+
+            <p id="hoverText" class="hover-text">Hover over a photo and click to enlarge it.</p>
+            <main id="img">
+                <img class="img" src="gcet1.jpg" alt="GCET campus photo 1">
+                <img class="img" src="gcet2.jpg" alt="GCET campus photo 2">
+                <img class="img" src="gcet3.jpg" alt="GCET campus photo 3">
+                <img class="img" src="gcet4.jpg" alt="GCET campus photo 4">
+                <img class="img" src="images/gcet5.jpg" alt="GCET campus photo 5">
+                <img class="img" src="images/gcet6.jpg" alt="GCET campus photo 6">
+
+            </main>
+    </div>
+    <footer>
+        <p>&copy; 2026 Govt. College of Engineering & Technology, Jammu. All Rights Reserved.</p>
+        <p>Email: info@gcetj.edu | Phone: +91 12345 67890</p>
+    </footer>
+    <div id="lightbox" class="lightbox">
+        <img id="lightboxImg" src="" alt="Enlarged photo">
+        <p id="lightboxCaption"></p>
+        <span class="lightbox-hint">Click anywhere or press Esc to close</span>
+    </div>
+    <button id="topBtn" type="button" title="Back to top">↑</button>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Settings - GCET Student Portal</title>
+        <link rel="stylesheet" href="style2.css">
+    </head>
+    <body>
+        <header class="topbar">
+            <a href="index.html" class="brand">
+                <img src="https://gcetj.ac.in/logo.jpg" alt="GCET Logo">
+                <div>
+                    <h1>GCET Jammu</h1>
+                    <p>Student Portal</p>
+                </div>
+            </a>
+            <div class="top-right">
+                <button id="themeToggle" class="theme-btn" type="button">🌙 Dark</button>
+                <div class="student-mini">
+                    <div class="avatar" data-student="initials">PS</div>
+                    <div>
+                        <strong data-student="name">Student</strong>
+                        <small>Roll No. <span data-student="roll"></span></small>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <div class="layout">
+            <aside class="sidebar">
+                <span class="sidebar-title">Main Menu</span>
+                <a href="student-portal.html"> Dashboard</a>
+                <a href="profile.html"> My Profile</a>
+                <a href="courses.html"> My Courses</a>
+                <a href="results.html"> My Results</a>
+                <a href="notices.html">Notice Board</a>
+                <a class="active" href="settings.html"> Settings</a>
+            <a href="change-password.html"> Change Password</a>
+                <a href="#" class="logout-link"> Logout</a>
+            </aside>
+            <main class="content">
+                <div class="page-title">
+                    <h2>Settings</h2>
+                    <p>Manage your basic portal preferences</p>
+                </div>
+                <section class="panel settings-form">
+                    <h3>Account Settings</h3>
+                    <div id="settingsMessage" class="form-message"></div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" data-student-input="email" readonly>
+                    </div>
+                    <div class="form-group">
+                        <label>Mobile Number</label>
+                        <input type="tel" data-student-input="mobile" readonly>
+                    </div>
+                    <p class="help-text">To change these, use <a href="profile.html"><u>My Profile</u></a>.</p>
+                    <div class="form-group">
+                        <label for="notifySelect">Notification Preference</label>
+                        <select id="notifySelect">
+                            <option>All Notifications</option>
+                            <option>Important Only</option>
+                            <option>None</option>
+                        </select>
+                    </div>
+                    <button class="small-btn" type="button" id="saveSettingsBtn">Save Changes</button>
+                </section>
+            </main>
+        </div>
+        <p style="text-align:center;margin:20px;">
+            <a href="index.html"> College Website</a>
+        </p>
+    <button id="topBtn" type="button" title="Back to top">↑</button>
+<script src="js/script.js"></script>
+<script src="js/validation.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Form - GCET Jammu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="form">
+    <div class="heading">
+        <a href="index.html"> <img class="gcetlogo" src="gcetlogo.jpg" alt=""> </a>
+        <h1 class="college-name">  GOVERNMENT COLLEGE OF ENGINEERING & TECHNOLOGY, JAMMU (Autonomous College) </h1>
+    </div>
+    <header>
+        <div class="navbar">
+            <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu">☰</button>
+            <nav class="nav-links" id="navLinks">
+                <a class="bar" href="home.html">Home</a>
+                <a class="bar" href="faculty.html">Faculty</a>
+                <a class="bar" href="student-portal.html">Students</a>
+                <a class="bar" href="gallery.html">photo gallery</a>
+                <a class="bar" href="admission.html">Student admission form</a>
+            </nav>
+            <button class="theme-btn" id="themeToggle" type="button">🌙 Dark</button>
+        </div>
+    </header>
+
+<div class="form-box">
+    <h1 class="heading1">College Student Registration Form</h1>
+    <br>
+
+    <!-- novalidate: JavaScript (admission.js) checks first for quick feedback.
+         The form is then sent with POST to process_admission.php, which validates AGAIN on the server. -->
+    <form id="admissionForm" action="process_admission.php" method="post" novalidate>
+
+        <div id="successMsg" class="success-box hidden"></div>
+
+        <h3>Personal Information</h3>
+
+        <label for="studentname">Student Name:</label>
+        <input type="text" id="studentname" name="studentname" placeholder="Enter your full name">
+        <span class="error" id="studentnameError"></span><br>
+
+        <label for="fathername">Father's Name:</label>
+        <input type="text" id="fathername" name="fathername" placeholder="Enter father's name">
+        <span class="error" id="fathernameError"></span><br>
+
+        <label for="mothername">Mother's Name:</label>
+        <input type="text" id="mothername" name="mothername" placeholder="Enter mother's name">
+        <span class="error" id="mothernameError"></span><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob">
+        <span class="error" id="dobError"></span><br>
+
+        <label>Gender:</label>
+        <input type="radio" id="genderMale" name="gender" value="male"> Male
+        <input type="radio" id="genderFemale" name="gender" value="female"> Female
+        <input type="radio" id="genderOther" name="gender" value="other"> Other
+        <span class="error" id="genderError"></span><br><br>
+
+        <label for="category">Category:</label>
+        <select id="category" name="category">
+            <option value="">Select Category</option>
+            <option>General</option>
+            <option>OBC</option>
+            <option>SC</option>
+            <option>ST</option>
+            <option>Other</option>
+        </select>
+        <span class="error" id="categoryError"></span><br>
+
+        <h3>Course Information</h3>
+
+        <label for="course">Course:</label>
+        <select id="course" name="course">
+            <option value="">Select Course</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>B.Sc</option>
+            <option>B.Com</option>
+        </select>
+        <span class="error" id="courseError"></span><br>
+
+        <label for="branch">Branch:</label>
+        <select id="branch" name="branch">
+            <option value="">Select Branch</option>
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+            <option>Electronics and Communication</option>
+            <option>Mechanical Engineering</option>
+            <option>Civil Engineering</option>
+        </select>
+        <span class="error" id="branchError"></span><br>
+
+        <label for="semester">Semester:</label>
+        <select id="semester" name="semester">
+            <option value="">Select Semester</option>
+            <option>1st Semester</option>
+            <option>2nd Semester</option>
+            <option>3rd Semester</option>
+            <option>4th Semester</option>
+            <option>5th Semester</option>
+            <option>6th Semester</option>
+            <option>7th Semester</option>
+            <option>8th Semester</option>
+        </select>
+        <span class="error" id="semesterError"></span><br>
+
+        <label for="enrollment">Enrollment Number:</label>
+        <input type="text" id="enrollment" name="enrollment" placeholder="Enter enrollment number">
+        <span class="error" id="enrollmentError"></span><br>
+
+        <h3>Contact Information</h3>
+
+        <label for="mobile">Mobile Number:</label>
+        <input type="tel" id="mobile" name="mobile" maxlength="10" placeholder="10-digit mobile number">
+        <span class="error" id="mobileError"></span><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter email address">
+        <span class="error" id="emailError"></span><br>
+
+        <label for="address">Address:</label>
+        <textarea id="address" name="address" placeholder="Enter your address"></textarea>
+        <span class="error" id="addressError"></span><br><br>
+
+        <label for="city">City:</label>
+        <input type="text" id="city" name="city" placeholder="Enter city">
+        <span class="error" id="cityError"></span><br>
+
+        <label for="state">State:</label>
+        <input type="text" id="state" name="state" placeholder="Enter state">
+        <span class="error" id="stateError"></span><br>
+
+        <label for="pincode">PIN Code:</label>
+        <input type="text" id="pincode" name="pincode" maxlength="6" placeholder="6-digit PIN code">
+        <span class="error" id="pincodeError"></span><br>
+
+        <h3>Other Information</h3>
+
+        <label>Hobbies:</label>
+        <input type="checkbox" name="hobby" value="sports"> Sports
+        <input type="checkbox" name="hobby" value="music"> Music
+        <input type="checkbox" name="hobby" value="reading"> Reading
+        <br><br>
+
+        <label for="photo">Upload Photo:</label>
+        <input type="file" id="photo" name="photo" accept="image/*">
+        <span class="error" id="photoError"></span><br><br>
+
+        <label class="declaration-label">
+            <input type="checkbox" id="declaration" name="declaration">
+            I declare that the information given above is correct.
+        </label>
+        <span class="error" id="declarationError"></span>
+
+        <div class="buttons">
+            <input type="submit" value="Register">
+            <input type="button" id="resetBtn" value="Clear">
+        </div>
+    </form>
+</div>
+
+<button id="topBtn" type="button" title="Back to top">↑</button>
+<script src="js/script.js"></script>
+<script src="js/admission.js"></script>
+</body>
+</html>
