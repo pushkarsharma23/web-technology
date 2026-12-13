@@ -1,0 +1,374 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f9;
+    color: #333333;
+    line-height: 1.6;
+}
+
+body.dark-mode {
+    background-color: #1e1e1e;
+    color: #f4f4f9;
+}
+
+body.dark-mode header,
+body.dark-mode footer,
+body.dark-mode .product-card,
+body.dark-mode .category-card,
+body.dark-mode .contact-form-container,
+body.dark-mode .contact-info,
+body.dark-mode .cart-summary,
+body.dark-mode .modal-content {
+    background-color: #2a2a2a;
+    color: #ffffff;
+}
+
+body.dark-mode nav a {
+    color: #ffffff;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background-color: #3a3a3a;
+    color: #ffffff;
+    border-color: #555555;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+    color: #f39c12;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#theme-btn {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eef2f5;
+    padding: 40px;
+    margin-bottom: 20px;
+}
+
+body.dark-mode .hero {
+    background-color: #333;
+}
+
+.hero-text {
+    max-width: 50%;
+}
+
+.hero-text h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero-text button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+.hero-text button:hover {
+    background-color: #219150;
+}
+
+.container {
+    padding: 20px 40px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+
+}
+
+.shopease {
+    width: 300px;
+
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-card img {
+    max-width: 100%;
+    border-radius: 4px;
+}
+
+.product-card h3 {
+    font-size: 18px;
+    margin: 10px 0 5px 0;
+}
+
+.product-card .price {
+    color: #e74c3c;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.product-card button {
+    margin-top: 8px;
+    padding: 6px 12px;
+    border: none;
+    background-color: #3498db;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.product-card button.add-btn {
+    background-color: #e67e22;
+}
+
+.product-card button:hover {
+    opacity: 0.9;
+}
+
+.categories-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.category-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.search-box {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    width: 50%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.filter-buttons {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.filter-buttons button {
+    padding: 8px 16px;
+    margin: 0 5px;
+    border: none;
+    background-color: #2c3e50;
+    color: white;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.cart-summary {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+.cart-summary ul {
+    list-style: none;
+    padding: 10px 0;
+}
+
+.cart-summary button {
+    padding: 6px 12px;
+    background-color: #c0392b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.about-section,
+.contact-wrapper {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.about-text,
+.contact-form-container,
+.contact-info {
+    flex: 1;
+}
+
+.contact-form-container,
+.contact-info {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form-msg {
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.contact-form-container button {
+    padding: 8px 15px;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.contact-form-container button.reset-btn {
+    background-color: #7f8c8d;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 300px;
+    text-align: center;
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #f39c12;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+
+    header,
+    .hero,
+    .about-section,
+    .contact-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    nav {
+        margin: 15px 0;
+    }
+
+    .search-box input {
+        width: 90%;
+    }
+}

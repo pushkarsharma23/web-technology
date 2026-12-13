@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">ShopEase</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html" class="active">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+        <div class="nav-right">
+            <button id="theme-btn">Dark Mode</button>
+            <div class="cart-icon">🛒 Cart (<span id="cart-count">0</span>)</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2>Our Products</h2>
+
+        <div class="search-box">
+            <input type="text" id="search-input" onkeyup="searchProducts()" placeholder="Search products by name...">
+        </div>
+
+        <div class="filter-buttons">
+            <button onclick="filterCategory('all')">All</button>
+            <button onclick="filterCategory('Electronics')">Electronics</button>
+            <button onclick="filterCategory('Clothing')">Clothing</button>
+            <button onclick="filterCategory('Accessories')">Accessories</button>
+        </div>
+
+        <div class="product-grid" id="product-list">
+
+            <div class="product-card Electronics">
+                <img src="images/headphones.jpg" alt="Wireless Headphones">
+                <h3>Wireless Headphones</h3>
+                <p class="price">₹49.99</p>
+                <p>High quality sound with long battery life.</p>
+                <button
+                    onclick="openModal('Wireless Headphones', '₹49.99', 'High quality sound with long battery life.', 'https://via.placeholder.com/200')">View
+                    Details</button>
+                <button class="add-btn" onclick="addToCart('Wireless Headphones', 49.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card Clothing">
+                <img src="images/thsirt.jpg" alt="Cotton T-Shirt">
+                <h3>Cotton T-Shirt</h3>
+                <p class="price">₹19.99</p>
+                <p>100% pure cotton comfortable t-shirt.</p>
+                <button
+                    onclick="openModal('Cotton T-Shirt', '₹19.99', '100% pure cotton comfortable t-shirt.', 'https://via.placeholder.com/200')">View
+                    Details</button>
+                <button class="add-btn" onclick="addToCart('Cotton T-Shirt', 19.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card Electronics">
+                <img src="images/smartwatch.webp" alt="Smart Watch">
+                <h3>Smart Watch</h3>
+                <p class="price">₹89.99</p>
+                <p>Track your health and daily activities.</p>
+                <button
+                    onclick="openModal('Smart Watch', '₹89.99', 'Track your health and daily activities.', 'https://via.placeholder.com/200')">View
+                    Details</button>
+                <button class="add-btn" onclick="addToCart('Smart Watch', 89.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card Accessories">
+                <img src="images/backpack.webp" alt="Leather Backpack">
+                <h3>Leather Backpack</h3>
+                <p class="price">₹59.99</p>
+                <p>Durable leather bag for daily usage.</p>
+                <button
+                    onclick="openModal('Leather Backpack', '₹59.99', 'Durable leather bag for daily usage.', 'https://via.placeholder.com/200')">View
+                    Details</button>
+                <button class="add-btn" onclick="addToCart('Leather Backpack', 59.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card Electronics">
+                <img src="images/speaker.webp" alt="Bluetooth Speaker">
+                <h3>Bluetooth Speaker</h3>
+                <p class="price">₹29.99</p>
+                <p>Portable speaker with deep bass output.</p>
+                <button
+                    onclick="openModal('Bluetooth Speaker', '₹29.99', 'Portable speaker with deep bass output.', 'https://via.placeholder.com/200')">View
+                    Details</button>
+                <button class="add-btn" onclick="addToCart('Bluetooth Speaker', 29.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card Clothing">
+                <img src="images/jeans.webp" alt="Denim Jacket">
+                <h3>Denim Jacket</h3>
+                <p class="price">₹69.99</p>
+                <p>Stylish blue denim jacket for winter.</p>
+                <button
+                    onclick="openModal('Denim Jacket', '₹69.99', 'Stylish blue denim jacket for winter.', 'https://via.placeholder.com/200')">View
+                    Details</button>
+                <button class="add-btn" onclick="addToCart('Denim Jacket', 69.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card Accessories">
+                <img src="images/sunglasses.jpg" alt="Sunglasses">
+                <h3>Sunglasses</h3>
+                <p class="price">₹24.99</p>
+                <p>UV protected stylish sunglasses.</p>
+                <button
+                    onclick="openModal('Sunglasses', '₹24.99', 'UV protected stylish sunglasses.', 'https://via.placeholder.com/200')">View
+                    Details</button>
+                <button class="add-btn" onclick="addToCart('Sunglasses', 24.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card Accessories">
+                <img src="images/shoes.webp" alt="Running shoes">
+                <h3>Sports Shoes</h3>
+                <p class="price">₹9.99</p>
+                <p>Lightweight running shoes for exercise.</p>
+                <button
+                    onclick="openModal('Sports Shoes', '₹79.99', 'Lightweight running shoes for exercise.', 'https://via.placeholder.com/200')">View
+                    Details</button>
+                <button class="add-btn" onclick="addToCart('Sports Shoes', 79.99)">Add to Cart</button>
+            </div>
+
+        </div>
+
+        <div class="cart-summary">
+            <h3>Shopping Cart Summary</h3>
+            <ul id="cart-items-list">
+                <li>No items in cart yet.</li>
+            </ul>
+            <p><strong>Total: ₹<span id="cart-total">0.00</span></strong></p>
+            <button onclick="clearCart()">Clear Cart</button>
+        </div>
+    </div>
+
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <img id="modal-img" src="" alt="Product Image">
+            <h3 id="modal-title">Product Title</h3>
+            <p id="modal-price" class="price"></p>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 ShopEase. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a> | <a href="#">Twitter</a> | <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <img class="shopease" src="/images/logo.png" alt="Shop Banner">
+        <nav>
+            <a class="navbar" href="index.html" class="active">Home</a>
+            <a class="navbar" href="products.html">Products</a>
+            <a class="navbar" href="about.html">About Us</a>
+            <a class="navbar" href="contact.html">Contact Us</a>
+        </nav>
+        <div class="nav-right">
+            <button id="theme-btn">Dark Mode</button>
+            <div class="cart-icon">🛒 Cart (<span id="cart-count">0</span>)</div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Welcome to ShopEase</h1>
+            <p>Your one-stop destination for quality electronics, fashion, and accessories at affordable prices.</p>
+            <button id="shop-now-btn">Shop Now</button>
+        </div>
+        <div class="hero-image">
+            <img class="shopease" src="/images/logo.png" alt="Shop Banner">
+        </div>
+    </section>
+
+    <section class="container">
+        <h2>Featured Products</h2>
+        <div class="product-grid" id="featured-products">
+            <div class="product-card">
+                <img class="shopease" src="/images/headphones.jpg" alt="Wireless Headphones">
+                <h3>Wireless Headphones</h3>
+                <p class="price">₹1499</p>
+                <p>High quality sound with long battery life.</p>
+                <button
+                    onclick="openModal('Wireless Headphones', '₹49.99', 'High quality sound with long battery life.', 'https://via.placeholder.com/200')">View
+                    Details</button>
+                <button class="add-btn" onclick="addToCart('Wireless Headphones', 49.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/images/thsirt.jpg" alt="Cotton T-Shirt">
+                <h3>Cotton T-Shirt</h3>
+                <p class="price">₹599</p>
+                <p>100% pure cotton comfortable t-shirt.</p>
+                <button
+                    onclick="openModal('Cotton T-Shirt', '₹19.99', '100% pure cotton comfortable t-shirt.', 'https://via.placeholder.com/200')">View
+                    Details</button>
+                <button class="add-btn" onclick="addToCart('Cotton T-Shirt', 19.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="/images/smartwatch.webp" alt="Smart Watch">
+                <h3>Smart Watch</h3>
+                <p class="price">₹89.99</p>
+                <p>Track your health and daily activities.</p>
+                <button
+                    onclick="openModal('Smart Watch', '₹89.99', 'Track your health and daily activities.', 'https://via.placeholder.com/200')">View
+                    Details</button>
+                <button class="add-btn" onclick="addToCart('Smart Watch', 89.99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/backpack.webp" alt="Leather Backpack">
+                <h3>Leather Backpack</h3>
+                <p class="price">₹59.99</p>
+                <p>Durable leather bag for daily usage.</p>
+                <button
+                    onclick="openModal('Leather Backpack', '₹59.99', 'Durable leather bag for daily usage.', 'https://via.placeholder.com/200')">View
+                    Details</button>
+                <button class="add-btn" onclick="addToCart('Leather Backpack', 59.99)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <h2>Shop by Categories</h2>
+        <div class="categories-grid">
+            <div class="category-card">
+                <h3>Electronics</h3>
+                <p>Gadgets, headphones, smartwatches and more.</p>
+            </div>
+            <div class="category-card">
+                <h3>Clothing</h3>
+                <p>Trendy wear for men and women.</p>
+            </div>
+            <div class="category-card">
+                <h3>Accessories</h3>
+                <p>Bags, sunglasses, and stylish accessories.</p>
+            </div>
+        </div>
+    </section>
+
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <img id="modal-img" src="" alt="Product Image">
+            <h3 id="modal-title">Product Title</h3>
+            <p id="modal-price" class="price"></p>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 ShopEase. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a> | <a href="#">Twitter</a> | <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
